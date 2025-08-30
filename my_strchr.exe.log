@@ -1,0 +1,344 @@
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF6F557FECE в функции strchr() в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF6F56427D0 (64-bit), Flags: Cmdre0, Thread: 0x5B3C (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6F557FECE in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr()
+# 1 0x00007FF6F557FE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:36:04, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:36:13
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: signal (4, 0x00): SIGILL: Попытка выполнить недопустимую операцию. Проверьте указатели на функции. 
+
+Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF6F557FECE в функции strchr() в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF6F56427D0 (64-bit), Flags: Cmdre0, Thread: 0x5B3C (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6F557FECE in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr()
+# 1 0x00007FF6F557FE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:36:04, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:36:13
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF6DB2AFEBD в функции strchr() в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF6DB3727D0 (64-bit), Flags: Cmdre0, Thread: 0x4044 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6DB2AFEBD in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr()
+# 1 0x00007FF6DB2AFE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:40:12, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:40:20
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: signal (4, 0x00): SIGILL: Попытка выполнить недопустимую операцию. Проверьте указатели на функции. 
+
+Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF6DB2AFEBD в функции strchr() в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF6DB3727D0 (64-bit), Flags: Cmdre0, Thread: 0x4044 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF6DB2AFEBD in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr()
+# 1 0x00007FF6DB2AFE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:40:12, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:40:20
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF77794FEBD в функции strchr() в файле C:/Users/boris/projects/Srtings/my_strchr.cpp на строке 15 в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF777A127D0 (64-bit), Flags: Cmdre0, Thread: 0x6E3C (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF77794FEBD in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr() at C:/Users/boris/projects/Srtings/my_strchr.cpp:15:
+
+     13: {
+     14:     size_t sizec = sizeof(*c)/sizeof(c[0]);
+=>   15:     printf("%ld", sizec);
+     16: }
+
+# 1 0x00007FF77794FE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main() at C:/Users/boris/projects/Srtings/my_strchr.cpp:9:
+
+      7:     const char* c = "Pri";
+      8:     const char* cs = "PPrivet";
+=>    9:     strchr(c, cs);
+     10: }
+     11: 
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:40:34, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:40:43
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: signal (4, 0x00): SIGILL: Попытка выполнить недопустимую операцию. Проверьте указатели на функции. 
+
+Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF77794FEBD в функции strchr() в файле C:/Users/boris/projects/Srtings/my_strchr.cpp на строке 15 в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF777A127D0 (64-bit), Flags: Cmdre0, Thread: 0x6E3C (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF77794FEBD in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr() at C:/Users/boris/projects/Srtings/my_strchr.cpp:15:
+
+     13: {
+     14:     size_t sizec = sizeof(*c)/sizeof(c[0]);
+=>   15:     printf("%ld", sizec);
+     16: }
+
+# 1 0x00007FF77794FE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main() at C:/Users/boris/projects/Srtings/my_strchr.cpp:9:
+
+      7:     const char* c = "Pri";
+      8:     const char* cs = "PPrivet";
+=>    9:     strchr(c, cs);
+     10: }
+     11: 
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:40:34, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:40:43
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF73A0CFEBD в функции strchr() в файле C:/Users/boris/projects/Srtings/my_strchr.cpp на строке 15 в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF73A1927D0 (64-bit), Flags: Cmdre0, Thread: 0x765C (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF73A0CFEBD in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr() at C:/Users/boris/projects/Srtings/my_strchr.cpp:15:
+
+     13: {
+     14:     size_t sizec = sizeof(*c)/sizeof(c[0]);
+=>   15:     printf("%lg", sizec);
+     16: }
+
+# 1 0x00007FF73A0CFE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main() at C:/Users/boris/projects/Srtings/my_strchr.cpp:9:
+
+      7:     const char* c = "Pri";
+      8:     const char* cs = "PPrivet";
+=>    9:     strchr(c, cs);
+     10: }
+     11: 
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:41:05, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:41:11
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_strchr.exe,
+
+ВНЕЗАПНО: signal (4, 0x00): SIGILL: Попытка выполнить недопустимую операцию. Проверьте указатели на функции. 
+
+Недопустимая операция.
+
+#1: Исключение EXCEPTION_ILLEGAL_INSTRUCTION (0xC000001D) при выполнении кода по адресу 0x00007FF73A0CFEBD в функции strchr() в файле C:/Users/boris/projects/Srtings/my_strchr.cpp на строке 15 в модуле C:\Users\boris\projects\Srtings\my_strchr.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF73A1927D0 (64-bit), Flags: Cmdre0, Thread: 0x765C (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF73A0CFEBD in C:\Users\boris\projects\Srtings\my_strchr.exe: strchr() at C:/Users/boris/projects/Srtings/my_strchr.cpp:15:
+
+     13: {
+     14:     size_t sizec = sizeof(*c)/sizeof(c[0]);
+=>   15:     printf("%lg", sizec);
+     16: }
+
+# 1 0x00007FF73A0CFE87 in C:\Users\boris\projects\Srtings\my_strchr.exe: main() at C:/Users/boris/projects/Srtings/my_strchr.cpp:9:
+
+      7:     const char* c = "Pri";
+      8:     const char* cs = "PPrivet";
+=>    9:     strchr(c, cs);
+     10: }
+     11: 
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 29 2025 23:41:05, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 29 2025 23:41:11
+
+Run file:	C:\Users\boris\projects\Srtings\my_strchr.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------

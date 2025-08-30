@@ -1,0 +1,684 @@
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF7FBA4FF99 в функции my_getline(). Попытка записать данные по адресу 0x00000000000000C8 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF7FBB157D0 (64-bit), Flags: Cmdre0, Thread: 0x44D4 (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7FBA4FF99 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline()
+# 1 0x00007FF7FBA4FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:52:20, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:52:31
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF7FBA4FF99 в функции my_getline(). Попытка записать данные по адресу 0x00000000000000C8 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF7FBB157D0 (64-bit), Flags: Cmdre0, Thread: 0x44D4 (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF7FBA4FF99 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline()
+# 1 0x00007FF7FBA4FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:52:20, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:52:31
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF74DFFFF86 в функции my_getline(). Попытка записать данные по адресу 0x00000000000000C8 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF74E0C57D0 (64-bit), Flags: Cmdre0, Thread: 0x5FFC (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF74DFFFF86 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline()
+# 1 0x00007FF74DFFFEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:52:44, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:53:03
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF74DFFFF86 в функции my_getline(). Попытка записать данные по адресу 0x00000000000000C8 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF74E0C57D0 (64-bit), Flags: Cmdre0, Thread: 0x5FFC (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF74DFFFF86 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline()
+# 1 0x00007FF74DFFFEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main()
+
+TXLib печалится: Нет информации об исходных файлах. Вы не забыли опцию -g при компиляции?
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:52:44, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:53:02
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF627F0FF86 в функции my_getline() в файле C:/Users/boris/projects/Srtings/my_getline.cpp на строке 31. Попытка записать данные по адресу 0x00000000000000C8 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF627FD57D0 (64-bit), Flags: Cmdre0, Thread: 0x4D8C (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF627F0FF86 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:31:
+
+     29:             *n *= 2;
+     30:         }
+=>   31:         *(lineptr[i]) = c;
+     32:         fscanf(stream, "%c", &c);
+     33:         i++;
+
+# 1 0x00007FF627F0FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:53:22, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:53:39
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF627F0FF86 в функции my_getline() в файле C:/Users/boris/projects/Srtings/my_getline.cpp на строке 31. Попытка записать данные по адресу 0x00000000000000C8 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF627FD57D0 (64-bit), Flags: Cmdre0, Thread: 0x4D8C (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF627F0FF86 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:31:
+
+     29:             *n *= 2;
+     30:         }
+=>   31:         *(lineptr[i]) = c;
+     32:         fscanf(stream, "%c", &c);
+     33:         i++;
+
+# 1 0x00007FF627F0FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:53:22, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:53:39
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FFA27B9A10D в функции RtlEnterCriticalSection(). Попытка записать данные по адресу 0x0000000000000068 в модуле C:\WINDOWS\SYSTEM32\ntdll.dll. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF65C9657D0 (64-bit), Flags: Cmdre0, Thread: 0x3110 (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FFA27B9A10D in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlEnterCriticalSection()
+# 1 0x00007FFA258D165B in C:\WINDOWS\System32\msvcrt.dll: getc()
+# 2 0x00007FF65C8A96CF in C:\Users\boris\projects\Srtings\my_getline.exe: in_ch()
+# 3 0x00007FF65C8A9EA1 in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_sformat()
+# 4 0x00007FF65C8A944E in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_vfscanf()
+# 5 0x00007FF65C8A7B2D in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_fscanf()
+
+# 6 0x00007FF65C89FF9D in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:32:
+
+     30:         }
+     31:         (*lineptr)[i] = c;
+=>   32:         fscanf(stream, "%c", &c);
+     33:         stream += 1;
+     34:         i++;
+
+# 7 0x00007FF65C89FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:56:23, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:56:39
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FFA27B9A10D в функции RtlEnterCriticalSection(). Попытка записать данные по адресу 0x0000000000000068 в модуле C:\WINDOWS\SYSTEM32\ntdll.dll. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF65C9657D0 (64-bit), Flags: Cmdre0, Thread: 0x3110 (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FFA27B9A10D in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlEnterCriticalSection()
+# 1 0x00007FFA258D165B in C:\WINDOWS\System32\msvcrt.dll: getc()
+# 2 0x00007FF65C8A96CF in C:\Users\boris\projects\Srtings\my_getline.exe: in_ch()
+# 3 0x00007FF65C8A9EA1 in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_sformat()
+# 4 0x00007FF65C8A944E in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_vfscanf()
+# 5 0x00007FF65C8A7B2D in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_fscanf()
+
+# 6 0x00007FF65C89FF9D in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:32:
+
+     30:         }
+     31:         (*lineptr)[i] = c;
+=>   32:         fscanf(stream, "%c", &c);
+     33:         stream += 1;
+     34:         i++;
+
+# 7 0x00007FF65C89FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:56:23, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:56:39
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FFA27B9A10D в функции RtlEnterCriticalSection(). Попытка записать данные по адресу 0x0000000000000068 в модуле C:\WINDOWS\SYSTEM32\ntdll.dll. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF78A9F57D0 (64-bit), Flags: Cmdre0, Thread: 0x7DC (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FFA27B9A10D in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlEnterCriticalSection()
+# 1 0x00007FFA258D165B in C:\WINDOWS\System32\msvcrt.dll: getc()
+# 2 0x00007FF78A9396CF in C:\Users\boris\projects\Srtings\my_getline.exe: in_ch()
+# 3 0x00007FF78A939EA1 in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_sformat()
+# 4 0x00007FF78A93944E in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_vfscanf()
+# 5 0x00007FF78A937B2D in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_fscanf()
+
+# 6 0x00007FF78A92FFA2 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:33:
+
+     31:         (*lineptr)[i] = c;
+     32:         stream += 1;
+=>   33:         fscanf(stream, "%c", &c);
+     34:         i++;
+     35:         printf("e");
+
+# 7 0x00007FF78A92FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:57:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:57:56
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FFA27B9A10D в функции RtlEnterCriticalSection(). Попытка записать данные по адресу 0x0000000000000068 в модуле C:\WINDOWS\SYSTEM32\ntdll.dll. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF78A9F57D0 (64-bit), Flags: Cmdre0, Thread: 0x7DC (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FFA27B9A10D in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlEnterCriticalSection()
+# 1 0x00007FFA258D165B in C:\WINDOWS\System32\msvcrt.dll: getc()
+# 2 0x00007FF78A9396CF in C:\Users\boris\projects\Srtings\my_getline.exe: in_ch()
+# 3 0x00007FF78A939EA1 in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_sformat()
+# 4 0x00007FF78A93944E in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_vfscanf()
+# 5 0x00007FF78A937B2D in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_fscanf()
+
+# 6 0x00007FF78A92FFA2 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:33:
+
+     31:         (*lineptr)[i] = c;
+     32:         stream += 1;
+=>   33:         fscanf(stream, "%c", &c);
+     34:         i++;
+     35:         printf("e");
+
+# 7 0x00007FF78A92FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:57:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:57:55
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FFA27B9A10D в функции RtlEnterCriticalSection(). Попытка записать данные по адресу 0x0000000000000068 в модуле C:\WINDOWS\SYSTEM32\ntdll.dll. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF78A9F57D0 (64-bit), Flags: Cmdre0, Thread: 0xD0C (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FFA27B9A10D in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlEnterCriticalSection()
+# 1 0x00007FFA258D165B in C:\WINDOWS\System32\msvcrt.dll: getc()
+# 2 0x00007FF78A9396CF in C:\Users\boris\projects\Srtings\my_getline.exe: in_ch()
+# 3 0x00007FF78A939EA1 in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_sformat()
+# 4 0x00007FF78A93944E in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_vfscanf()
+# 5 0x00007FF78A937B2D in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_fscanf()
+
+# 6 0x00007FF78A92FFA2 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:33:
+
+     31:         (*lineptr)[i] = c;
+     32:         fscanf(stream, "%c", &c);
+=>   33:         i++;
+     34:         printf("e");
+     35:     }
+
+# 7 0x00007FF78A92FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:57:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:59:42
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FFA27B9A10D в функции RtlEnterCriticalSection(). Попытка записать данные по адресу 0x0000000000000068 в модуле C:\WINDOWS\SYSTEM32\ntdll.dll. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF78A9F57D0 (64-bit), Flags: Cmdre0, Thread: 0xD0C (Main), _doserrno: 2 (No such file or directory). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FFA27B9A10D in C:\WINDOWS\SYSTEM32\ntdll.dll: RtlEnterCriticalSection()
+# 1 0x00007FFA258D165B in C:\WINDOWS\System32\msvcrt.dll: getc()
+# 2 0x00007FF78A9396CF in C:\Users\boris\projects\Srtings\my_getline.exe: in_ch()
+# 3 0x00007FF78A939EA1 in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_sformat()
+# 4 0x00007FF78A93944E in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_vfscanf()
+# 5 0x00007FF78A937B2D in C:\Users\boris\projects\Srtings\my_getline.exe: __mingw_fscanf()
+
+# 6 0x00007FF78A92FFA2 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:33:
+
+     31:         (*lineptr)[i] = c;
+     32:         fscanf(stream, "%c", &c);
+=>   33:         i++;
+     34:         printf("e");
+     35:     }
+
+# 7 0x00007FF78A92FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 20:57:46, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 20:59:42
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib предупреждает:
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF740F4FFF6 в функции my_getline() в файле C:/Users/boris/projects/Srtings/my_getline.cpp на строке 37. Попытка записать данные по адресу 0x0000000000000021 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+#1: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF7410157D0 (64-bit), Flags: Cmdre0, Thread: 0x69F0 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF740F4FFF6 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:37:
+
+     35:         i++;
+     36:     }
+=>   37:     *lineptr[i] = '\0';
+     38:     return (ssize_t)i;
+     39:     }
+
+# 1 0x00007FF740F4FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 21:05:25, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 21:05:39
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
+
+--------------------------------------------------
+TXLib соболезнует...
+
+Программа: C:\Users\boris\projects\Srtings\my_getline.exe,
+
+ВНЕЗАПНО: signal (11, 0x00): SIGSEGV: Доступ по неверному указателю. Ставьте ассерты! 
+
+Нарушение доступа к памяти.
+
+#1: Исключение EXCEPTION_ACCESS_VIOLATION (0xC0000005) при выполнении кода по адресу 0x00007FF740F4FFF6 в функции my_getline() в файле C:/Users/boris/projects/Srtings/my_getline.cpp на строке 37. Попытка записать данные по адресу 0x0000000000000021 в модуле C:\Users\boris\projects\Srtings\my_getline.exe. Спасибо _txVectoredExceptionHandler(), что сообщил. Люблю его <3
+
+С помощью функции signal() вы можете сами обработать эту ошибку.
+
+#2: TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400], Instance: 0x00007FF7410157D0 (64-bit), Flags: Cmdre0, Thread: 0x69F0 (Main). 
+
+--------------------------------------------------
+Стек вызовов:
+
+# 0 0x00007FF740F4FFF6 in C:\Users\boris\projects\Srtings\my_getline.exe: my_getline() at C:/Users/boris/projects/Srtings/my_getline.cpp:37:
+
+     35:         i++;
+     36:     }
+=>   37:     *lineptr[i] = '\0';
+     38:     return (ssize_t)i;
+     39:     }
+
+# 1 0x00007FF740F4FEA2 in C:\Users\boris\projects\Srtings\my_getline.exe: main() at C:/Users/boris/projects/Srtings/my_getline.cpp:11:
+
+      9:     size_t numb = 200;
+     10:     char* lineptr = NULL;
+=>   11:     my_getline(&lineptr, &numb, file_pointer);
+     12:     printf("%s\n", lineptr);
+     13:     printf("\n");
+
+--------------------------------------------------
+Developed with:
+
+The Dumb Artist Library (TX Library)
+TXLib [Ver: 00173a, Rev: 174, Date: 2025-08-17 06:00:49 +0400]
+Copyright (C) Ded (Ilya Dedinsky, http://txlib.ru) <mail@txlib.ru>
+See license on: http://txlib.ru
+
+TXLib file:	C:\Users\boris\Downloads\TX\TXLib.h
+Compiled:	Aug 30 2025 21:05:25, GNU g++ 15.2.0, std=201703L, MinGW-W64 Runtime 13.0.0 (alpha - rev. 0) 0000-00-00, 64-bit, Debug
+Started:	Aug 30 2025 21:05:39
+
+Run file:	C:\Users\boris\projects\Srtings\my_getline.exe
+Directory:	C:\Users\boris\projects\Srtings
+
+--------------------------------------------------
